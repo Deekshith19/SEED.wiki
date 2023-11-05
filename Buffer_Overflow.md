@@ -1,0 +1,58 @@
+# Environment Setup
+
+## Turning Off Countermeasures
+
+### Address Space Randomization
+![image](https://github.com/Deekshith19/SEED/assets/56424454/0e91c38f-bd6a-4fef-96cf-1cffeebe4a6b)
+
+### Configuring /bin/sh
+![image](https://github.com/Deekshith19/SEED/assets/56424454/172e809f-baea-4456-b257-6e2701efd4bb)
+
+
+# Task 1
+
+## The C version of Shellcode
+
+![Screenshot from 2023-11-05 21-42-10](https://github.com/Deekshith19/SEED/assets/56424454/54867f27-81ef-40ce-a615-47c093e11a14)
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/bad391e2-66d3-4a2c-81f5-77bd5d46bed0)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/a62ec398-c252-45d9-8f70-1e81a47df481)
+
+## Task:Invoking the Shellcode
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/1ef7874a-45ef-4885-880e-046746170c78)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/e2580b06-6e2d-477a-8b05-d9d000c87aa7)
+64 bit version of shell code is loaded
+
+
+# Task 2: Understanding Vulnerable Program
+![image](https://github.com/Deekshith19/SEED/assets/56424454/a1730b69-c44c-4158-a168-a95012a5c538)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/b0a8f2a8-dc01-4760-b175-19ba9a28c40c)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/eda0f300-9a34-4d03-becb-3142a36b4d8e)
+•	The program "stack.c" is compiled with stack protection disabled and made executable from the stack.
+•	The program is executed, but it doesn't receive any input  and exits normally.
+•	The program permissions are changed to be owned by root and set as Set-UID.
+•	When the program is executed again, it still doesn't receive any input.
+•	Can’t exploited the buffer overflow vulnerability in the program, so it currently doesn't perform any unauthorized actions.
+
+
+# Task 3: Launching Attack on 32-bit Program
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/fa30a2c9-7e17-402e-8d75-23ed7001ca52)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/2abc19ce-1250-451e-8759-4b8715fa9b86)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/13a031f7-a531-40bb-828c-2e88a2add9ac)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/035da848-fdb7-47fc-a483-43f529cf91ca)
+First we have to find  out the difference b/w ebp and buffer using  the debugger .That value was 108 . this offset value we can the difference b/w the return address and the beginning of the buffer ie  108 +4 = 112 (that is where return address). The value of the return address Should help us to jump into nop region b/w the shellcode and the return address.so we fill that space with nops and we will be able to arrive at our shell code.so the return should be a value which is greater than ebp . 
+
+•	The goal was to execute "stack-L1" with the "badfile" as input. 
+•	The buffer overflow vulnerability in "stack-L1" is expected to overwrite the return address with the address of the shellcode in the "badfile." 
+•	This should lead to the execution of the shellcode, giving you a root shell.
+•	After running  "stack-L1" with the "badfile" as input, it appears that the exploit was successful.  gained root privileges, as indicated by the "id" command output
+
+
+# Task4: Launching attack without knowing buffer size
+
+New Python program exploit.py
+![image](https://github.com/Deekshith19/SEED/assets/56424454/f37c22c6-5a65-4107-881e-b68b049cd363)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/30f1822e-89f8-4049-b95b-f7e979a88c81)
+
