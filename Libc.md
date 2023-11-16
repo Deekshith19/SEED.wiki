@@ -28,4 +28,13 @@ C program called prtenv.c get the address of the MYSHELL variable to pass it as 
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/8c624eb1-d86d-44fc-91a9-72afea60def3)
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/854247f8-0c12-4479-ae63-707cd59b380c)
 
+## 3.3 Launching the Attack
+Compiled and created new debuggable binary file called retlib_dbg for gdb debugging
+![image](https://github.com/Deekshith19/SEED/assets/56424454/87ad5e8b-d21c-4f35-8f3f-41abe583b944)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/905e7db3-bd40-44cc-8262-bd2f9ff9d8b2)
+
+Now we got the position of EBP frame pointer;24, now add that to exploit.py
+
+
+
 
