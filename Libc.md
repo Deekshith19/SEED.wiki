@@ -35,6 +35,15 @@ Compiled and created new debuggable binary file called retlib_dbg for gdb debugg
 
 Now we got the position of EBP frame pointer;24, now add that to exploit.py
 
+The address of the system() = 0xf7e12420
+
+The address of the exit() = 0xf7e04f80
+
+The address of the /bin/sh = 0xfffd3fb
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/6132c1e6-5eea-4f1b-aa1f-c0599ae5dee5)
+
+
 
 
 
