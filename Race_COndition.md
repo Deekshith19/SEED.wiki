@@ -60,6 +60,23 @@ But No permission is keep showing in the terminal when target
 It is because /tmp/XYZ is automatically turned to root owned when target_process.sh is runned.
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/5fbcb987-2cd1-435b-9033-0e2bd2b07051)
 
+## 4.3 Task 2.C: An Improved Attack Method
+
+Defining new_attack.c
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/2ea06e18-3a1f-423b-bade-a7786915dda0)
+ 
+Compiled this program
+
+When the target_process.sh and new_attack got ran at a time , then we get the output the passwd file has been changed.
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/d8e8ea6a-1c06-4917-9ac8-4206021f980c)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/8b103684-923e-4e09-afb6-cd72a1ba2053)
+
+
+Now the user test is added to /etc/passwd
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/b7cff092-fdda-46ac-b89b-b0d9d79703bb)
 
  
 
