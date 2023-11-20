@@ -79,6 +79,36 @@ Now the user test is added to /etc/passwd
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/b7cff092-fdda-46ac-b89b-b0d9d79703bb)
 
  
+# 5 Task 3: Countermeasures
+
+## 5.1Task 3.A: Applying the Principle of Least Privilege
+
+new_vulp.c
+![image](https://github.com/Deekshith19/SEED/assets/56424454/81d36f8e-9136-40b7-9701-395947c74b1d)
+
+
+Compiled new_vulp.c and tried to run traget_pocess.sh along with attack
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/e9a42396-00e0-4186-b4b9-c05b56db5298)
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/ee4be684-312a-4267-88c3-595d2d7d53e8)
+![image](https://github.com/Deekshith19/SEED/assets/56424454/45705793-5eee-428c-81a2-156aec5b9fec)
+
+Since now the access, fopen and fwrite system calls do not have permission to write to root owned /etc/passwd file, the attack failed showing the No Permission message.
+
+## 5.2 Task 3.B: Using Ubuntu’s Built-in Scheme
+
+Enabled ubuntu’s built in protection mechanism
+“sudo sysctl -w fs.protected_symlinks=1”
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/400794b0-0e89-47f3-902f-eccf38abb4f2)
+
+Launched the attack agaim
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/66bc8369-be46-4690-b987-4ee0e23d6cfd)
+
+Symbolic Link Protection only allows fopen system call, when the owner of the Symbolic Link match
+either the follower or the directory owner
 
 
 
