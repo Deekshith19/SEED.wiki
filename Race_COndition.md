@@ -107,7 +107,7 @@ Launched the attack agaim
 
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/66bc8369-be46-4690-b987-4ee0e23d6cfd)
 
-Symbolic Link Protection only allows fopen system call, when the owner of the Symbolic Link match
+Symbolic Link Protection only allows fopen system call, when the owner of the Symbolic Link match for
 either the follower or the directory owner
 
 
