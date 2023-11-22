@@ -71,4 +71,8 @@ Here I have put the start value as 100 and return address rbp
 
 # Tasks 7: Defeating dash’s Countermeasure
 
+Configuring dash shell
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/208ae9f1-91ec-4d15-9350-07855114654d)
+
 
