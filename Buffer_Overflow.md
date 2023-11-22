@@ -56,3 +56,19 @@ New Python program exploit.py
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/f37c22c6-5a65-4107-881e-b68b049cd363)
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/30f1822e-89f8-4049-b95b-f7e979a88c81)
 
+
+# Task 5
+
+![![image](https://github.com/Deekshith19/SEED/assets/56424454/20d59a1b-cf86-44df-9d5d-bce6b63a8f05)
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/4ed5fefa-5850-4746-b67a-200d9e615563)
+
+some changes are made to exploit.py
+
+![image](https://github.com/Deekshith19/SEED/assets/56424454/272fe126-130b-4c11-a2d1-99cd2de37e51)
+
+Here I have put the start value as 100 and return address rbp
+
+# Tasks 7: Defeating dash’s Countermeasure
+
+
