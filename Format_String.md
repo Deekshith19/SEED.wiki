@@ -25,6 +25,10 @@
 # 4 Task 2 Printing Out the Server Program's Memory
 
 ## Task 2.A; Stack Data
+The goal is to print out the data on the stack. How many %x format specifiers
+do you need so you can get the server program to print out the first four bytes of your input? You
+can put some unique numbers (4 bytes) there, so when they are printed out, you can immediately tell.
+This number will be essential for most of the subsequent tasks, so make sure you get it right
 
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/84cd6c2e-3b8b-4848-8a14-fa13a1019b49)
 
@@ -32,6 +36,9 @@
 
 
 ## Task 2.B: Heap Data
+There is a secret message (a string) stored in the heap area, and you can find the
+address of this string from the server printout. Your job is to print out this secret message. To achieve
+this goal, you need to place the address (in the binary form) of the secret message in the format string
 
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/b1992647-8e3d-40e4-85ea-28d9ce6d70eb)
 
