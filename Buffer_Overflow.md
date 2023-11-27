@@ -59,7 +59,6 @@ New Python program exploit.py
 
 # Task 5
 
-![![image](https://github.com/Deekshith19/SEED/assets/56424454/20d59a1b-cf86-44df-9d5d-bce6b63a8f05)
 
 ![image](https://github.com/Deekshith19/SEED/assets/56424454/4ed5fefa-5850-4746-b67a-200d9e615563)
 
